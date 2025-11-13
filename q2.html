@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio page showcasing projects, navigation, and contact form." />
+  <title>Portfolio — Varnika Sharma</title>
+
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="q2.css">
+
+  <!-- Small internal CSS for page-specific overrides -->
+  <style>
+    /* keeps a tighter max-width on very large screens */
+    main { max-width: 1100px; margin: 0 auto; }
+    /* subtle focus outline for accessibility */
+    a:focus, button:focus, input:focus, textarea:focus { outline: 3px solid rgba(102,153,255,0.25); outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Varnika Sharma</h1>
+        <p class="tag">Web Developer • MCA Candidate</p>
+      </div>
+
+      <nav class="nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero container">
+      <h2>Portfolio</h2>
+      <p>Selected projects that demonstrate front-end development, UX focus, and small-business tools.</p>
+    </section>
+
+    <section id="projects" class="container projects-section" aria-labelledby="projects-heading">
+      <h3 id="projects-heading">Project Showcase</h3>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <img src="crochet.png" alt="Screenshot of Project 1" class="project-thumb" />
+          <div class="project-body">
+            <h4>Small Business Landing</h4>
+            <p class="muted">HTML, CSS</p>
+            <p>Responsive quiz with animated feedback and score leaderboard.</p>
+            <p class="project-actions">
+              <a class="btn" href="#">Live</a>
+              <a class="btn btn-outline" href="#">Source</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="railway.png" alt="Screenshot of Project 2" class="project-thumb" />
+          <div class="project-body">
+            <h4>Railway Reservation System</h4>
+            <p class="muted">HTML, CSS, PHP</p>
+            <p class="project-actions">
+              <a class="btn" href="#">Live</a>
+              <a class="btn btn-outline" href="#">Source</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="simonsays.png" alt="Screenshot of Project 3" class="project-thumb" />
+          <div class="project-body">
+            <h4>Simon says game</h4>
+            <p class="muted">HTML, CSS, Canvas</p>
+            <p>memory game</p>
+            <p class="project-actions">
+              <a class="btn" href="#">Live</a>
+              <a class="btn btn-outline" href="#">Source</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="flavournest.png" alt="Screenshot of Project 4" class="project-thumb" />
+          <div class="project-body">
+            <h4>Cafe menu page</h4>
+            <p class="muted">HTML CSS PHP</p>
+            <p>Helps in finding nearby customers for a cafe </p>
+            <p class="project-actions">
+              <a class="btn" href="#">Live</a>
+              <a class="btn btn-outline" href="#">Source</a>
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="container about-section" aria-labelledby="about-heading">
+      <h3 id="about-heading">About</h3>
+      <p>I focus on building user-facing apps with clean interfaces, accessible markup, and pragmatic performance. I enjoy learning new patterns and collaborating on projects that solve real user problems.</p>
+    </section>
+
+    <section id="contact" class="container contact-section" aria-labelledby="contact-heading">
+      <h3 id="contact-heading">Contact</h3>
+
+      <form action="#" method="post" class="contact-form" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required placeholder="Your full name">
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="you@example.com">
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required placeholder="Brief message"></textarea>
+        </div>
+
+        <div class="form-row form-actions">
+          <button type="submit" class="btn primary">Send Message</button>
+          <button type="reset" class="btn btn-outline">Reset</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 Varnika Sharma. All rights reserved.</p>
+      <p class="small">Designed with HTML & CSS • Responsive • Accessible</p>
+    </div>
+  </footer>
+
+  <!-- Minimal JS for nav toggle (optional) -->
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.nav-list');
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!expanded));
+      nav.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

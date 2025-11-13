@@ -1,0 +1,59 @@
+<html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+        <div>
+            <center>
+            <form class="formvalidation">
+                <label>Name</label><br>
+                <input type="text" id="name" placeholder="enter name"><br>
+                <label>Contact</label><br>
+                <input type="text" id="contact" placeholder="enter phone number" ><br>
+                <label>Password</label><br>
+                <input type="password" id="password" placeholder="enter password" ><br>
+                <label>Confirm Password</label><br>
+                <input type="password" id="conpass"placeholder="enter confirm password" ><br>
+                <button type="button" id="submit" onclick="">submit your form</button>
+            </form>
+            </center>
+        
+
+   <script>
+    document.getElementById('submit').onclick = function () {
+        const name = document.getElementById('name').value.trim();
+        const contact = document.getElementById('contact').value.trim();
+        const password = document.getElementById('password').value;
+        const conpass = document.getElementById('conpass').value;
+
+        
+        if (name === "") {
+            alert("Name is required.");
+            return;
+        }
+
+       
+        if (!/^\d{10}$/.test(contact)) {
+            alert("Contact must be a valid 10-digit number.");
+            return;
+        }
+
+       
+        if (password.length < 6) {
+            alert("Password must be at least 6 characters long.");
+            return;
+        }
+
+        
+        if (password !== conpass) {
+            alert("Passwords do not match.");
+            return;
+        }
+
+        alert("Form submitted successfully!");
+    };
+</script>
+
+       </div>
+    </body>
+</html>
